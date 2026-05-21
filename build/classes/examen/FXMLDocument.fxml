@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane id="AnchorPane" prefHeight="505.0" prefWidth="809.0" xmlns:fx="http://javafx.com/fxml/1" xmlns="http://javafx.com/javafx/26" fx:controller="examen.FXMLDocumentController">
+    <children>
+        <Label fx:id="label" layoutX="126" layoutY="120" minHeight="16" minWidth="69" />
+      <Label layoutX="227.0" layoutY="27.0" text="Gestion de stock ">
+         <font>
+            <Font size="24.0" />
+         </font>
+      </Label>
+      <Pane layoutX="37.0" layoutY="73.0" prefHeight="201.0" prefWidth="274.0" style="-fx-background-color: #B6ADAD;">
+         <children>
+            <Label layoutX="13.0" layoutY="15.0" text="Nom:" />
+            <Label layoutX="16.0" layoutY="64.0" text="Prix:" />
+            <Label layoutX="13.0" layoutY="105.0" text="Quantité:" />
+            <Label layoutX="10.0" layoutY="149.0" text="Catégorie:" />
+            <TextField fx:id="txt_name" layoutX="80.0" layoutY="11.0" />
+            <TextField fx:id="txt_prix" layoutX="80.0" layoutY="60.0" />
+            <TextField fx:id="txt_quantité" layoutX="80.0" layoutY="101.0" />
+            <TextField fx:id="txt_categorie" layoutX="80.0" layoutY="145.0" />
+         </children>
+      </Pane>
+      <Button fx:id="btn_add" layoutX="37.0" layoutY="334.0" mnemonicParsing="false" onAction="#Add" text="Ajouter" />
+      <Button fx:id="btn_delete" layoutX="227.0" layoutY="334.0" mnemonicParsing="false" onAction="#Delete" text="Supprimer" />
+      <Button fx:id="btn_update" layoutX="135.0" layoutY="334.0" mnemonicParsing="false" onAction="#Update" text="Modifier" />
+      <TableView fx:id="tab_gest_stock" layoutX="377.0" layoutY="86.0" prefHeight="280.0" prefWidth="378.0">
+        <columns>
+          <TableColumn fx:id="id_column" prefWidth="75.0" text="ID" />
+          <TableColumn fx:id="id_nom" prefWidth="75.0" text="Nom" />
+            <TableColumn fx:id="id_prix" prefWidth="75.0" text="Prix" />
+            <TableColumn fx:id="id_quantité" prefWidth="75.0" text="Quantité" />
+            <TableColumn fx:id="id_categorie" prefWidth="75.0" text="Catégorie" />
+        </columns>
+      </TableView>
+    </children>
+</AnchorPane>
